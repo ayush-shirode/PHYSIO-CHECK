@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Env files (ALL env variants)
+.env
+.env.*
+*.env
+
+# Optional (if you want to be explicit)
+server/.env
+frontend/.env
